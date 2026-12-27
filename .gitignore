@@ -1,0 +1,13 @@
+# Godot 4.x cache & builds
+.godot/
+build/
+*.exe
+*.pck
+*.console.exe
+export_presets.cfg.bak
+
+# OS / Editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
